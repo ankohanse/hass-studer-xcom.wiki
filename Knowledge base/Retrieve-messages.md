@@ -2,7 +2,7 @@
 
 The latest message from the Studer devices is available via the 'Latest Message' entity (sensor.studer_4001_xcom_99022). Related sensors will provide info about the source device the message originated from and the message timestamp.
 
-![messages sensors](/images/Retrieve-messages1.png)
+![messages sensors](https://github.com/ankohanse/hass-studer-xcom/wiki/images/Retrieve-messages1.png)
 
 This functionality requires that the Xcom-LAN/232i device is discovered. For existing integration configurations, go to Settings -> Integration -> Studer-Innotec and press the gear icon to triger discovery of new devices.
 
@@ -18,5 +18,5 @@ As a result, the 'Is message pending' entity will always show as Off when the 'L
 ## Get-Message Service
 A service call is available to retrieve any message in the system. Index 0 will retrieve the latest message (and reset the 'is message pending' flag), subsequent indexes will retrieve older messages.
 
-![get-message service](/images/Retrieve-messages2.png)
+![get-message service](https://github.com/ankohanse/hass-studer-xcom/wiki/images/Retrieve-messages2.png)
 
